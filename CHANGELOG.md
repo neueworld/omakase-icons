@@ -2,6 +2,46 @@
 
 Also at https://icons.oma-kase.com/changelog
 
+## 1.0.0 (2026-12-24): Stable release, with 3D icons and Figma and Framer plugins
+
+## What stable means
+
+Icon names, component names and options won't change or disappear without a new major version. You can update within version 1 without editing your code.
+
+The set itself is the same 297 icons as 0.10.0, each in 4 styles and 2 corner shapes. That is 2,376 ready-made SVGs, all free under the MIT licence.
+
+## 3D icons
+
+Any icon can now be a 3D picture with a transparent background, for landing pages, slides and app store images. Open the [3D page](https://icons.oma-kase.com/3d-icons), choose an icon, and turn it, change its material and colour, and download it. It is drawn in your browser, so there is nothing to install.
+
+![Twelve Omakase icons as orange 3D coins](https://icons.oma-kase.com/changelog/1.0.0/3d-icons.png)
+
+- **Free:** a 512px picture of every icon in satin orange. Commercial use is fine; reselling them as an icon pack is not.
+- **3D licence, $49 once:** 2048px pictures in every material, colour and angle.
+
+The flat icons are not affected. They stay free.
+
+## Plugins for Figma and Framer
+
+Search the set, choose a style, corner and size, and place the icon on your canvas. Both plugins are free, and new icons appear in them without an update.
+
+- [Omakase Icons for Figma](https://www.figma.com/community/plugin/1703049662627549196/omakase-icons)
+- [Omakase Icons for Framer](https://www.framer.com/marketplace/plugins/omakase-icons/)
+
+![The Omakase Icons plugin, with style, corner and size controls above a grid of icons](https://icons.oma-kase.com/changelog/1.0.0/plugin.png)
+
+## 3D in the MCP server
+
+AI coding tools have a new tool, `get_3d_icon`, which returns an icon as a 3D coin. The 512px picture needs no key. Full-size files for licence holders are coming to the server soon; until then, download them from the 3D page.
+
+## Custom icons
+
+Need something the set doesn't have? [Describe your product](https://icons.oma-kase.com/custom-icons) and get a suggested list. We draw up to 20 icons in the Omakase style for $99 and deliver them in 48 hours.
+
+## Upgrading
+
+Install the new version as usual. No icon was renamed, removed or redrawn since 0.10.0.
+
 ## 0.10.0 (2026-11-13): 46 more icons that complete the families
 
 ## Families, completed

@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.oma-kase/icons",
   "title": "Omakase Icons",
-  "description": "Search free MIT SVG icons and paste React, Vue, Svelte or SVG code. No auth.",
+  "description": "297 free MIT SVG icons as React, Vue, Svelte or SVG code, plus 3D coin pictures.",
   "websiteUrl": "https://icons.oma-kase.com/mcp-server",
   "repository": {
     "url": "https://github.com/neueworld/omakase-icons",
     "source": "github"
   },
-  "version": "0.10.0",
+  "version": "1.0.0",
   "remotes": [
     {
       "type": "streamable-http",
