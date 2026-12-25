@@ -32,7 +32,9 @@ Search the set, choose a style, corner and size, and place the icon on your canv
 
 ## 3D in the MCP server
 
-AI coding tools have a new tool, `get_3d_icon`, which returns an icon as a 3D coin. The 512px picture needs no key. Full-size files for licence holders are coming to the server soon; until then, download them from the 3D page.
+AI coding tools have a new tool, `get_3d_icon`, which returns an icon as a 3D coin. The 512px picture needs no key.
+
+With a 3D licence key in the server's settings, it returns 2048px files instead: all 297 icons in six materials, tilted left or facing front. [How to add your key](https://icons.oma-kase.com/mcp-server#licence-h).
 
 ## Custom icons
 
